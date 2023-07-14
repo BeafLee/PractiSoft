@@ -32,6 +32,8 @@ import controladores.controlador_informe_estudiante as cont_infes
 import controladores.controlador_desempenio as cont_des
 import controladores.controlador_lineaDesarrollo as controlador_lineaDesarrollo
 
+import utils.transport
+import utils.session
 app = Flask(__name__)
 app.config["DEBUG"] = True
 app.config['SECRET_KEY'] = 'ByteSquad S.A.C. - PRACTISOFT'
